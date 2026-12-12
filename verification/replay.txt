@@ -1,0 +1,3 @@
+$ lake env leanchecker --fresh --verbose Spike
+replaying Spike with --fresh
+exit 0

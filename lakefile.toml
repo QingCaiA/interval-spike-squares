@@ -1,0 +1,6 @@
+name = "interval-spike-squares"
+version = "1.0.0"
+defaultTargets = ["Spike"]
+
+[[lean_lib]]
+name = "Spike"

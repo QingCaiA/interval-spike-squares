@@ -1,0 +1,28 @@
+$ lean --version
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+exit 0
+$ lake --version
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+exit 0
+$ lake build
+✔ [2/40] Built Spike.Basic (1.2s)
+✔ [4/40] Built Spike.Cycle (3.9s)
+✔ [6/40] Built Spike.Graph (3.9s)
+✔ [8/40] Built Spike.Rigid (3.9s)
+✔ [10/40] Built Spike.Fold (3.9s)
+✔ [12/40] Built Spike.Pair (3.9s)
+✔ [14/40] Built Spike.Triple (3.9s)
+✔ [16/40] Built Spike.Double (4.0s)
+✔ [18/40] Built Spike.Run (4.8s)
+✔ [20/40] Built Spike.Arc (4.8s)
+✔ [22/40] Built Spike.Prefix (4.9s)
+✔ [24/40] Built Spike.Count (2.0s)
+✔ [26/40] Built Spike.Scale (2.0s)
+✔ [28/40] Built Spike.Windows (1.8s)
+✔ [30/40] Built Spike.Classify (1.5s)
+✔ [32/40] Built Spike.SquareFold (1.5s)
+✔ [34/40] Built Spike.Five (2.0s)
+✔ [36/40] Built Spike.Bands (3.0s)
+✔ [38/40] Built Spike (6.7s)
+Build completed successfully (40 jobs).
+exit 0
